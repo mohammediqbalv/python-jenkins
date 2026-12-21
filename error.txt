@@ -1,10 +1,12 @@
 PYTHON EXECUTION ERROR
 ======================
 Job: 03-python-execution
-Build: 5
-Date: Mon Dec 21 13:20:29 IST 2026
+Build: 7
+Date: Mon Dec 21 13:35:37 IST 2026
 
+addition operation
+20
 Traceback (most recent call last):
-  File "/Users/mohammediqbalv/.jenkins/workspace/03-python-execution/sample.py", line 1, in <module>
-    piarint("hello iqbal")
-NameError: name 'piarint' is not defined
+  File "/Users/mohammediqbalv/.jenkins/workspace/03-python-execution/sample.py", line 6, in <module>
+    shsh
+NameError: name 'shsh' is not defined
