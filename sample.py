@@ -1,2 +1,2 @@
-print("hello iqbal")
+piarint("hello iqbal")
 
