@@ -1,10 +1,11 @@
 PYTHON EXECUTION ERROR
 ======================
 Job: 03-python-execution
-Build: 8
-Date: Mon Dec 21 13:45:49 IST 2026
+Build: 10
+Date: Mon Dec 21 13:54:09 IST 2026
 
+hello iqbal here
 Traceback (most recent call last):
-  File "/Users/mohammediqbalv/.jenkins/workspace/03-python-execution/sample.py", line 1, in <module>
-    x=prompt("enter your name")
-NameError: name 'prompt' is not defined
+  File "/Users/mohammediqbalv/.jenkins/workspace/03-python-execution/sample.py", line 2, in <module>
+    dd
+NameError: name 'dd' is not defined
