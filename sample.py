@@ -1,7 +1,2 @@
-print("addition operation")
-a=10
-b=10
-c=a+b
-print(c)
-shsh
-
+x=prompt("enter your name")
+print(x)
