@@ -1,1 +1,2 @@
-print("this is my first program")
+wprint("this is my first program")
+
