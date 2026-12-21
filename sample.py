@@ -1,2 +1,7 @@
-piarint("hello iqbal")
+print("addition operation")
+a=10
+b=10
+c=a+b
+print(c)
+
 
