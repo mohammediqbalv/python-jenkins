@@ -1,2 +1,1 @@
-x=prompt("enter your name")
-print(x)
+print("hello iqbal here")
